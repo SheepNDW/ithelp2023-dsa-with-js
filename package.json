@@ -11,8 +11,8 @@
     "test:ui": "vitest --ui"
   },
   "devDependencies": {
-    "@vitest/ui": "^0.34.2",
-    "vite": "^4.4.5",
-    "vitest": "^0.34.2"
+    "@vitest/ui": "^4.0.15",
+    "vite": "^7.2.7",
+    "vitest": "^4.0.15"
   }
 }
