@@ -4,7 +4,7 @@
 
 ## 環境建立
 
-node 版本：18
+node 版本：22
 
 ```bash
 pnpm install
